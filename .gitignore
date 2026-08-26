@@ -1,0 +1,149 @@
+# ============================================================
+# 项目特定
+# ============================================================
+
+# 模型权重（约 972MB，随项目目录迁移，但不进 git）
+idphoto-server/.u2net/
+
+# 生成结果图（运行时自动生成）
+idphoto-server/outputs/
+idphoto-csharp/outputs/
+
+# AI 辅助工具目录
+.codebuddy/
+.trae/
+.trae-cn/
+.cursor/
+.aider*
+
+# ============================================================
+# 日志与临时文件
+# ============================================================
+*.log
+*.out
+*.err
+*.out.log
+*.err.log
+retry.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+logs/
+*.DELETE.*
+
+# ============================================================
+# 操作系统
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ============================================================
+# 编辑器 / IDE
+# ============================================================
+.vscode/
+.idea/
+*.code-workspace
+.history/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ============================================================
+# Python（idphoto-server）
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# 测试 / 覆盖率
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ============================================================
+# Node.js / 前端（idphoto-app）
+# ============================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm
+.yarn-integrity
+.pnp.*
+.parcel-cache
+.nuxt/
+.output/
+
+# uni-app 打包产物
+unpackage/
+
+# ============================================================
+# .NET / C#（idphoto-csharp）
+# ============================================================
+[Bb]in/
+[Oo]bj/
+*.pdb
+*.cache
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.publishsettings
+PublishScripts/
+
+# ============================================================
+# 密钥 / 环境变量
+# ============================================================
+.env
+*.env
+.env.*
+!.env.example
+secrets.json
+*.key
+*.pem
+*.p12
+*.pfx
